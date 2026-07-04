@@ -1,0 +1,1 @@
+This folder is reserved for client-side hooks and state utilities.

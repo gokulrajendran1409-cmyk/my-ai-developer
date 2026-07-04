@@ -1,0 +1,1 @@
+This folder is reserved for API service wrappers used by the UI.

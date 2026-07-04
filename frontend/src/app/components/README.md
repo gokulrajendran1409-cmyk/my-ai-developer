@@ -1,0 +1,1 @@
+This folder is reserved for reusable UI components as the project grows.

@@ -1,0 +1,1 @@
+This folder is reserved for shared TypeScript interfaces and types.
